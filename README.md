@@ -38,16 +38,23 @@ The project explored four main components:
 - Feature-level fusion and ablation experiments.
 - Exploration of MixUp-based training strategies.
 
-## Technologies
+## Technologies & Tools
 
-- **Programming:** Python
-- **Deep Learning:** PyTorch
-- **Computer Vision:** OpenCV
-- **Visual Feature Extraction:** ResNet50
-- **Temporal Modeling:** BiGRU
-- **Optical Flow:** SEA-RAFT
-- **Pose Estimation:** YOLOv8-Pose
-- **Computing Environment:** Boston University Shared Computing Cluster (SCC)
+| Area | Technologies |
+|---|---|
+| Programming | Python |
+| Deep Learning | PyTorch |
+| Computer Vision | OpenCV |
+| CNN Feature Extraction | ResNet50 |
+| Temporal Modeling | BiGRU |
+| Optical Flow | SEA-RAFT |
+| Human Pose Estimation | YOLOv8-Pose |
+| Computing Infrastructure | Boston University SCC |
+
+## Project Documentation
+
+- [System Architecture](docs/architecture.md)
+- [Methodology & Experimental Design](docs/methodology.md)
 
 ## Key Learning Outcomes
 
