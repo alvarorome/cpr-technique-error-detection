@@ -1,0 +1,36 @@
+
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Model weights
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+checkpoints/
+weights/
+
+# Dataset and videos
+*.mp4
+*.avi
+*.mov
+*.zip
+*.csv
+data/
+dataset/
+datasets/
+videos/
+
+# Generated files
+logs/
+outputs/
+cache/
+*.o*
+
+# IDE and system
+.vscode/
+.idea/
+.DS_Store
