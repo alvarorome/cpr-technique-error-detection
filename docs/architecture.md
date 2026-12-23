@@ -80,3 +80,29 @@ The main technical challenges include:
 This document describes the high-level architecture and experimental design.
 
 It intentionally excludes course datasets, restricted implementation code, pretrained model weights and private course materials.
+
+
+## System Architecture Diagram
+
+```mermaid
+flowchart TD
+    A["CPR Video Input"] --> B["Video Preprocessing"]
+    
+    B --> C["RGB Frame Extraction"]
+    B --> D["Optical Flow Estimation"]
+    B --> E["Human Pose Estimation"]
+
+    C --> F["ResNet50 Feature Extraction"]
+    F --> G["BiGRU Temporal Modeling"]
+
+    D --> H["Motion Representation"]
+    E --> I["17 COCO Keypoints"]
+
+    G --> J["Multimodal Feature Fusion"]
+    H --> J
+    I --> J
+
+    J --> K["Multi-label Classification"]
+    K --> L["CPR Technique Error Predictions"]
+```
+
