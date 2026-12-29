@@ -23,7 +23,7 @@ This project investigates how computer vision and deep learning can identify CPR
 The central research question is whether combining appearance, posture and motion provides complementary information for recognising CPR technique errors.
 
 <p align="center">
-  <img src="docs/architecture-overview.svg" width="100%" alt="Conceptual architecture: CPR video is processed into RGB, pose and optical-flow streams, then modelled and fused for multi-label prediction" />
+  <img src="docs/architecture-overview.png" width="100%" alt="Conceptual architecture: CPR video is processed into RGB, pose and optical-flow streams, then modelled and fused for multi-label prediction" />
 </p>
 
 ## Methodology
